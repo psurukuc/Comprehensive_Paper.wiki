@@ -19,6 +19,7 @@
  3. Timeline (1)
 * Completed and current work (6 pages)
  1. Characterization of detector material (2)
+Include the details of reflectivity measurements
  2. Investigation of structural and mechanical properties of segmentation design (2)
  3. Identification of PSD method (2)
  4. Covariance matrix for identification of effects of varying properties of the detector(1)
