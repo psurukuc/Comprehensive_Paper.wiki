@@ -1,21 +1,23 @@
-## List of items to be added to the Comprehensive Paper
-[] Neutrinos and their history (9 pages)
- [] Postulation and discovery (1 page)
- [] Phenomenology (3 pages)
- [] Establishment of properties of neutrinos (2 pages)
- [] Reactors' role in neutrino discoveries (2 pages)
-[] Anomalies and potential for new physics (6 pages)
- [] Several anomalies (2 pages)
- [] Reactor antineutrino anomaly (2 pages)
- [] Possible explanations for observed anomalies (1 pages)
-[] PROSPECT (6 pages)
- [] Selection of location and reactor (2 pages)
- [] Detector Design (3 pages)
-[] Proposed PhD research
- [] Hardware
- [] Software
- [] Timeline
-[] Completed and current work
- [] Characterization of detector material
- [] Investigation of structural and mechanical properties of segmentation desgin
- [] 
+### List of items to be added to the Comprehensive Paper (30-40 pages)
+* Neutrinos and their history (9 pages)
+ 1. Postulation and discovery (1 page)
+ 2. Phenomenology (3 pages)
+ 3. Establishment of properties of neutrinos (2 pages)
+ 4. Reactors' role in neutrino discoveries (2 pages)
+* Anomalies and potential for new physics (6 pages)
+ 1. Several anomalies (2 pages)
+ 2. Reactor antineutrino anomaly (2 pages)
+ 3. Possible explanations for observed anomalies (1 pages)
+* PROSPECT (7 pages)
+ 1. Physics goals
+ 3. Selection of location and reactor (2 pages)
+ 2. Detector Design (5 pages)
+* Proposed PhD research(6 pages)
+ 1. Hardware (2)
+ 2. Software (3)
+ 3. Timeline (1)
+* Completed and current work (6 pages)
+ 1. Characterization of detector material (2)
+ 2. Investigation of structural and mechanical properties of segmentation design (2)
+ 3. Identification of PSD method (2)
+ 4. Additional material to be added later
