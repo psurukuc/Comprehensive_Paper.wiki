@@ -5,14 +5,14 @@
  3. Uncovering neutrino properties (2 pages)
  4. Role of reactors in neutrino experiments (2 pages)
 * Anomalies and potential for new physics (7 pages)
- 2. Reactor antineutrino anomaly (2 pages)
- 1. Various observational discrepancies (2 pages)
+ 1. Reactor antineutrino anomaly (2 pages)
+ 2. Various observational discrepancies (2 pages)
  3. Possible explanations for observed anomalies (1 pages)
  4. Sterile neutrino phenomenology(1 page)
 * PROSPECT (7 pages)
  1. Physics goals
- 3. Selection of location and reactor (2 pages)
- 2. Detector Design (5 pages)
+ 2. Reactor location and backgrounds (2 pages)
+ 3. Detector Design (5 pages)
 * Proposed PhD research(6 pages)
  1. Hardware (2)
  2. Software (3)
@@ -21,4 +21,5 @@
  1. Characterization of detector material (2)
  2. Investigation of structural and mechanical properties of segmentation design (2)
  3. Identification of PSD method (2)
- 4. Additional material to be added later
+ 4. Covariance matrix for identification of effects of varying properties of the detector(1)
+ 5. Additional material to be added later
