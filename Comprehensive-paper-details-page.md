@@ -11,14 +11,15 @@ _Fermi Gf, , Lepton flavor conversation, Oscillation, PMNS matrix_
  2. Various observational discrepancies (2 pages)
  3. Possible explanations for observed anomalies (1 pages)
  4. Sterile neutrino phenomenology(1 page)
-* PROSPECT (7 pages)
+* PROSPECT experiment(7 pages)
  1. Physics goals
  2. Reactor location and backgrounds (2 pages)
  3. Detector Design (5 pages)
-* Proposed PhD research(6 pages)
- 1. Hardware (2)
- 2. Software (3)
- 3. Timeline (1)
+
+* Proposed PhD research(6 pages)  
+  1. Oscillation measurement 
+  2. Reactor Spectrum
+  3. Timeline (1)
 * Completed and current work (6 pages)
  1. Characterization of detector material (2)  
   Include the details of reflectivity measurements
