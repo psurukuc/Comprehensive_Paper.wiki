@@ -20,7 +20,7 @@ _Fermi Gf, , Lepton flavor conversation, Oscillation, PMNS matrix_
 * PROSPECT experiment(7 pages)
  1. Physics goals (1 page)
  2. Reactor location and backgrounds (2 pages)
- 3. Detector Design (5 pages)
+ 3. Detector Design (4 pages)
 
 * Proposed PhD research(5 pages)  
   1. Oscillation measurement ( 2 pages)
